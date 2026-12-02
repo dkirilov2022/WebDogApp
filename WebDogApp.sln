@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebDogApp.Core", "WebDogApp.Core\WebDogApp.Core.csproj", "{0A20DDCB-79E0-488D-8820-B7918B2DF27A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebDogApp.Infrastructure", "WebDogApp.Infrastructure\WebDogApp.Infrastructure.csproj", "{B9B9FB9F-F156-4E38-9A2D-CF95B3DBB624}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebDogApp", "WebDogApp\WebDogApp.csproj", "{F1882A3C-FC27-4159-86BF-AB8E49C329C6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0A20DDCB-79E0-488D-8820-B7918B2DF27A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0A20DDCB-79E0-488D-8820-B7918B2DF27A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0A20DDCB-79E0-488D-8820-B7918B2DF27A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0A20DDCB-79E0-488D-8820-B7918B2DF27A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B9B9FB9F-F156-4E38-9A2D-CF95B3DBB624}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B9B9FB9F-F156-4E38-9A2D-CF95B3DBB624}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B9B9FB9F-F156-4E38-9A2D-CF95B3DBB624}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B9B9FB9F-F156-4E38-9A2D-CF95B3DBB624}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F1882A3C-FC27-4159-86BF-AB8E49C329C6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F1882A3C-FC27-4159-86BF-AB8E49C329C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F1882A3C-FC27-4159-86BF-AB8E49C329C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F1882A3C-FC27-4159-86BF-AB8E49C329C6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
