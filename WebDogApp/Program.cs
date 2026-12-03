@@ -3,12 +3,13 @@ using Microsoft.EntityFrameworkCore;
 using WebDogApp.Core.Contracts;
 using WebDogApp.Core.Services;
 using WebDogApp.Infrastructure.Data;
+using WebDogApp.Infrastructure.Data.infrastructure;
 
 namespace WebDogApp.Infrastructure.Data;
 
 public class Program
 {
-    public static void Main(string[] args)
+    public static async Task Main(string[] args)
     {
         var builder = WebApplication.CreateBuilder(args);
 
@@ -37,6 +38,9 @@ public class Program
         builder.Services.AddTransient<IDogService, DogService>();
 
         var app = builder.Build();
+
+        // Seed the breeds so the breed dropdown is populated.
+        await app.PrepareDatabase();
 
         // Configure the HTTP request pipeline.
         if (app.Environment.IsDevelopment())

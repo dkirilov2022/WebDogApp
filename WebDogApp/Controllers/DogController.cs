@@ -12,7 +12,7 @@ public class DogController : Controller
     private readonly IDogService _dogService;
     private readonly IBreedService _breedService;
 
-    public DogController(DogService dogService, IBreedService breedService)
+    public DogController(IDogService dogService, IBreedService breedService)
     {
         this._dogService = dogService;
         this._breedService = breedService;
