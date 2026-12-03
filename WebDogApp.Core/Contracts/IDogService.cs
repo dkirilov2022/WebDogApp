@@ -14,5 +14,5 @@ public interface IDogService
     
     bool RemoveById(int dogId);
     
-    List<Dog> GetDogsByBreedId(string searchStringBreed, string searchStringName);
+    List<Dog> GetDogsByBreedId(string searchStringBreed, string searchStringName, string? searchStringAge);
 }

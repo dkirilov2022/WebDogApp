@@ -38,22 +38,24 @@ public class DogService : IDogService
         return dogs;
     }
 
-    public List<Dog> GetDogsByBreedId(string searchStringBreed, string searchStringName)
+    public List<Dog> GetDogsByBreedId(string searchStringBreed, string searchStringName, string? searchStringAge)
     {
         List<Dog> dogs = _context.Dogs.ToList();
-        if (!string.IsNullOrEmpty(searchStringBreed) && !string.IsNullOrEmpty(searchStringName))
+        if (!string.IsNullOrWhiteSpace(searchStringBreed))
         {
-            dogs = dogs.Where(d => d.Breed.Name.Contains(searchStringBreed) && d.Name.Contains(searchStringName)).ToList();
+            dogs = dogs.Where(d => d.Breed.Name.Contains(searchStringBreed, StringComparison.OrdinalIgnoreCase)).ToList();
         }
-        else if (!string.IsNullOrEmpty(searchStringName))
+
+        if (!string.IsNullOrWhiteSpace(searchStringName))
         {
-            dogs = dogs.Where(d => d.Breed.Name.Contains(searchStringBreed)).ToList();
+            dogs = dogs.Where(d => d.Name.Contains(searchStringName, StringComparison.OrdinalIgnoreCase)).ToList();
         }
-        else if (!string.IsNullOrEmpty(searchStringName))
+
+        if (int.TryParse(searchStringAge, out int age))
         {
-            dogs = dogs.Where(d => d.Name.Contains(searchStringName)).ToList();
+            dogs = dogs.Where(d => d.Age == age).ToList();
         }
-        
+
         return dogs;
     }
 

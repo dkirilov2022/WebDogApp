@@ -18,9 +18,9 @@ public class DogController : Controller
         this._breedService = breedService;
     }
 
-    public IActionResult Index(string searchStringBreed, string searchStringName)
+    public IActionResult Index(string searchStringBreed, string searchStringName, string? searchStringAge)
     {
-        List<IndexVM> dogs = _dogService.GetDogsByBreedId(searchStringBreed, searchStringName)
+        List<IndexVM> dogs = _dogService.GetDogsByBreedId(searchStringBreed, searchStringName, searchStringAge)
             .Select(item => new IndexVM
             {
                 Id = item.Id,
